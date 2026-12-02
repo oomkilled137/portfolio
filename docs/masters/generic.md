@@ -61,6 +61,13 @@ Technologies: Java, Spring Boot, Groovy Spock
 Technologies: TypeScript, React, react-three-fiber, graph modeling, pathfinding, physics simulation
 Link: https://github.com/oomkilled137/yoyo-mount-visualizer
 
+### Revolutions
+
+Android app that collects yo-yo tutorial videos from YouTube channels into one library, with A-B looping and slow motion for drilling the hard part of a trick. Quota-aware incremental sync via the YouTube Data API, trick grouping across channels, and loops saved locally in Room, with signed release APKs published by GitHub Actions.
+
+Technologies: Kotlin, Jetpack Compose, Android, Room, Retrofit, YouTube Data API, GitHub Actions
+Link: https://github.com/oomkilled137/revolutions
+
 ### Spin Ledger (closed source)
 
 Single pane of glass for buy/sell/trade activity across skill toy community forums. Ingests unstructured, schemaless forum listings, normalizes them into a taxonomy-aware data model via deterministic rule-based entity extraction, and serves them through an indexed, searchable marketplace dashboard.

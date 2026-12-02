@@ -111,6 +111,13 @@ Technologies: Kubernetes
 Technologies: TypeScript, React, react-three-fiber, 3D visualization, graph modeling, pathfinding, physics simulation, Zod schema validation, Vite, pnpm monorepo, vitest
 Link: https://github.com/oomkilled137/yoyo-mount-visualizer
 
+### Revolutions
+
+Android app that collects yo-yo tutorial videos from YouTube channels into one library, with A-B looping and slow motion for drilling the hard part of a trick. Ingests channels through the YouTube Data API v3 with quota-aware incremental sync (later refreshes stop at the first known video, about 1 quota unit per channel), classifies tutorials by title and groups them by trick across channels, and parses description timestamps into ready-made loop sections. A guided "Revolution" mode sets A and B points, loops at 0.25x to 1x speed, and saves loops locally in a Room database. GitHub Actions builds every change and publishes a signed release APK on each merge to main for sideloading through Obtainium.
+
+Technologies: Kotlin, Jetpack Compose, Android, Room, Retrofit, OkHttp, kotlinx.serialization, Coil, YouTube Data API v3, GitHub Actions
+Link: https://github.com/oomkilled137/revolutions
+
 ### Spin Ledger (closed source)
 
 Single pane of glass for buy/sell/trade activity across skill toy community forums. Ingests unstructured, schemaless forum listings that resist conventional parsing, normalizes them into a taxonomy-aware data model, and serves them through an indexed, searchable marketplace dashboard, turning fragmented community commerce into structured, queryable data. Ingestion runs against Discourse's JSON API with deterministic rule-based entity extraction that exploits the forums' strict listing conventions, enriched by live lookups against a companion taxonomy catalog service. LLM-based parsing grounded in the live taxonomy is in development, deliberately deferred at launch where it was cost-prohibitive for a project at this stage.
